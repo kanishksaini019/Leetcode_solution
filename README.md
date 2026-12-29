@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/kanishksaini019/Leetcode_solution/tree/master/1392-longest-happy-prefix) |
 | [2223-sum-of-scores-of-built-strings](https://github.com/kanishksaini019/Leetcode_solution/tree/master/2223-sum-of-scores-of-built-strings) |
 | [3340-check-balanced-string](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3340-check-balanced-string) |
+| [3853-merge-close-characters](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3853-merge-close-characters) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 | [4030-check-ascii-palindromic](https://github.com/kanishksaini019/Leetcode_solution/tree/master/4030-check-ascii-palindromic) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/kanishksaini019/Leetcode_solution/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/kanishksaini019/Leetcode_solution/tree/master/0735-asteroid-collision) |
+| [3853-merge-close-characters](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3853-merge-close-characters) |
 | [3959-check-good-integer](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3959-check-good-integer) |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3987-minimum-total-cost-to-process-all-elements) |
 | [4020-elevator-requests-i](https://github.com/kanishksaini019/Leetcode_solution/tree/master/4020-elevator-requests-i) |
@@ -112,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kanishksaini019/Leetcode_solution/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/kanishksaini019/Leetcode_solution/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3852-smallest-pair-with-different-frequencies) |
+| [3853-merge-close-characters](https://github.com/kanishksaini019/Leetcode_solution/tree/master/3853-merge-close-characters) |
 | [4038-count-integers-appearing-in-a-single-block](https://github.com/kanishksaini019/Leetcode_solution/tree/master/4038-count-integers-appearing-in-a-single-block) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/kanishksaini019/Leetcode_solution/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/kanishksaini019/Leetcode_solution/tree/master/4049-count-values-with-equally-spaced-occurrences-ii) |
